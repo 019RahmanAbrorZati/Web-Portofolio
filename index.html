@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="id" class="dark scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahman Abror Zati — Informatics Engineering &amp; Backend Developer</title>
+
+  <!-- Tailwind CSS CDN with plugins -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Tailwind Configuration -->
+  <script id="tailwind-config">
+    /** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'electric-blue': '#3B82F6',
+            'violet-accent': '#8B5CF6',
+            'success': '#34D399',
+            'light-primary': '#0058BE',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#2170E4',
+            'light-on-primary-container': '#FEFCFF',
+            'light-secondary': '#6B38D4',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#8455EF',
+            'light-on-secondary-container': '#FFFBFF',
+            'light-error': '#BA1A1A',
+            'light-on-error': '#FFFFFF',
+            'light-background': '#FAF8FF',
+            'light-on-background': '#131B2E',
+            'light-surface': '#FAF8FF',
+            'light-surface-container-low': '#F2F3FF',
+            'light-surface-container': '#EAEDFF',
+            'light-surface-container-high': '#E2E7FF',
+            'light-on-surface': '#131B2E',
+            'light-on-surface-variant': '#424754',
+            'light-outline': '#727785',
+            'light-outline-variant': '#C2C6D6',
+            'dark-primary': '#ADC6FF',
+            'dark-on-primary': '#002E6A',
+            'dark-primary-container': '#4D8EFF',
+            'dark-on-primary-container': '#001C46',
+            'dark-secondary': '#D0BCFF',
+            'dark-on-secondary': '#3C0091',
+            'dark-secondary-container': '#571BC1',
+            'dark-on-secondary-container': '#C4ABFF',
+            'dark-error': '#FFB4AB',
+            'dark-on-error': '#690005',
+            'dark-background': '#0B1326',
+            'dark-on-background': '#DAE2FD',
+            'dark-surface': '#0B1326',
+            'dark-surface-dim': '#0B1326',
+            'dark-surface-bright': '#31394D',
+            'dark-surface-container-lowest': '#060E20',
+            'dark-surface-container-low': '#131B2E',
+            'dark-surface-container': '#171F33',
+            'dark-surface-container-high': '#222A3D',
+            'dark-surface-container-highest': '#2D3449',
+            'dark-on-surface': '#DAE2FD',
+            'dark-on-surface-variant': '#C2C6D6',
+            'dark-outline': '#8C909F',
+            'dark-outline-variant': '#424754',
+          },
+          borderRadius: {
+            'sm': '6px',
+            'DEFAULT': '10px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-sm': '48px',
+            'section-lg': '80px',
+            'page-margin': '24px',
+          },
+          fontFamily: {
+            'display': ['"Radio Canada Big"', 'sans-serif'],
+            'headline': ['"Radio Canada Big"', 'sans-serif'],
+            'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'mono': ['"Red Hat Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+            'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '250ms',
+            'surface-exit': '150ms',
+          },
+          transitionDelay: {
+            'state-change': '0ms',
+            'surface-enter': '0ms',
+            'surface-exit': '0ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+            'surface-exit': 'cubic-bezier(0.3, 1, 1, 1)',
+          },
+        },
+      },
+    };
+    if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+  </script>
+
+  <!-- React 18 & ReactDOM 18 -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+
+  <!-- Typography & Material Symbols Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Radio+Canada+Big:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body
+  class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased selection:bg-electric-blue/30 selection:text-dark-on-surface">
+
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden">
+    <!-- Animated Cyber Tech & Aurora Background -->
+    <div id="ambient-background" class="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
+      <!-- Animated Fluid Aurora Mesh Orbs -->
+      <div class="bg-orb bg-orb-1 rounded-full bg-electric-blue/25 blur-[100px]"></div>
+      <div class="bg-orb bg-orb-2 rounded-full bg-violet-accent/25 blur-[110px]"></div>
+      <div class="bg-orb bg-orb-3 rounded-full bg-cyan-400/20 blur-[95px]"></div>
+      <div class="bg-orb bg-orb-4 rounded-full bg-indigo-500/20 blur-[105px]"></div>
+
+      <!-- Cyber Grid Perspective Overlay -->
+      <div class="bg-cyber-grid absolute inset-0"></div>
+
+      <!-- Interactive Particle Constellation Canvas -->
+      <canvas id="bg-particles-canvas" class="absolute inset-0 w-full h-full"></canvas>
+    </div>
+
+    <!-- A. FIXED GLASSMORPHISM NAVBAR WITH GOOEYNAV -->
+    <header id="site-navbar"
+      class="fixed top-0 left-0 right-0 z-50 w-full bg-dark-surface/75 backdrop-blur-md border-b border-dark-outline-variant/40 shadow-lg transition-colors duration-surface-enter ease-surface-enter">
+      <div class="max-w-6xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Logo with Count-Up Effect -->
+        <a href="#home" id="site-logo"
+          class="group inline-flex items-center gap-gutter-xs font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tracking-tight focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm select-none"
+          title="Rahman Abror Zati">
+          <span id="logo-counter" class="inline-flex items-center font-bold tracking-normal tabular-nums">
+            <span class="logo-digit" data-target="R">R</span>
+            <span class="logo-digit" data-target="A">A</span>
+            <span class="logo-digit" data-target="Z">Z</span>
+          </span>
+          <span id="logo-dot" class="text-electric-blue transition-transform duration-300 group-hover:scale-125">.</span>
+        </a>
+
+        <!-- Desktop GooeyNav React Mount -->
+        <div id="gooey-nav-root" class="hidden md:flex items-center"></div>
+
+        <!-- Desktop CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Download CV Button -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon"
+            type="button" onclick="openCvModal()"
+            class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-surface-container dark:bg-dark-surface-container-low/80 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label hover:border-violet-accent hover:text-dark-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-secondary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+            <span class="text-label-lg">Download CV</span>
+          </button>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button"
+            data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+            aria-controls="mobile-menu-drawer"
+            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-electric-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu-drawer"
+        class="hidden md:hidden bg-light-surface-container dark:bg-dark-surface-container-low/95 backdrop-blur-lg border-b border-light-outline-variant dark:border-dark-outline-variant/60 px-page-margin py-gutter-lg">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+          <a href="#home" data-mobile-nav="home"
+            class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg bg-electric-blue/15 text-dark-primary">Home</a>
+          <a href="#about" data-mobile-nav="about"
+            class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-dark-surface-container">About</a>
+          <a href="#portfolio" data-mobile-nav="portfolio"
+            class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-dark-surface-container">Portfolio</a>
+          <a href="#contact" data-mobile-nav="contact"
+            class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-dark-surface-container">Contact</a>
+          <button type="button" onclick="openCvModal()"
+            class="mt-2 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+            <span>Download CV</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="relative z-10 flex-1 pt-20">
+      <!-- B. HERO SECTION -->
+      <section id="home"
+        class="scroll-mt-24 max-w-6xl mx-auto px-page-margin pt-12 pb-section-sm md:pt-20 md:pb-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl lg:gap-12">
+          <!-- Left Column: Intro & CTAs -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <!-- Availability Status Badge -->
+            <span role="status"
+              class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container/80 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-primary">
+              <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+              <span class="font-label text-label-md">Available for Opportunities</span>
+            </span>
+
+            <!-- Greeting + Name + Role -->
+            <div class="flex flex-col gap-gutter-sm">
+              <p class="font-mono text-mono-sm text-electric-blue tracking-wide">Hello, I'm</p>
+              <h1
+                class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+                Rahman Abror Zati
+              </h1>
+              <div
+                class="flex flex-wrap items-center gap-gutter-sm text-title-md md:text-title-lg font-title text-dark-primary">
+                <span class="material-symbols-outlined text-title-lg text-electric-blue"
+                  aria-hidden="true">terminal</span>
+                <span id="typing-role" aria-live="polite">Mahasiswa Teknik Informatika</span>
+                <span class="typing-cursor inline-block w-0.5 h-5 bg-electric-blue" aria-hidden="true"></span>
+              </div>
+              <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Mahasiswa Teknik Informatika | Backend Developer | Web Developer
+              </p>
+            </div>
+
+            <!-- Bio & Supporting Tagline -->
+            <div class="flex flex-col gap-gutter-sm max-w-prose">
+              <p
+                class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Perkenalkan, saya Rahman Abror Zati, mahasiswa S1 Teknik Informatika Universitas Negeri Surabaya yang
+                memiliki ketertarikan pada pengembangan web, backend development, perancangan database, dan analisis
+                data. Saya senang membangun solusi digital yang fungsional serta mengembangkan kemampuan melalui
+                berbagai proyek dan pengalaman nyata.
+              </p>
+              <p class="font-body text-body-md text-dark-primary">
+                Mengubah ide menjadi solusi digital yang bermanfaat.
+              </p>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+              <a href="#portfolio"
+                class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container font-label hover:bg-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change">
+                <span class="text-label-lg">Explore My Projects</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <button type="button" onclick="openCvModal()"
+                class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-surface-container dark:bg-dark-surface-container-low/80 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label hover:border-violet-accent hover:text-dark-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-secondary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+                <span class="text-label-lg">Download CV</span>
+              </button>
+
+              <a href="#contact"
+                class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label hover:border-electric-blue hover:bg-dark-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change">
+                <span class="text-label-lg">Contact Me</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Real Profile Portrait + Gradient Glow + Tech Elements -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-sm">
+              <!-- Decorative Gradient Glow -->
+              <div
+                class="absolute -inset-4 rounded-xl bg-gradient-to-tr from-electric-blue/30 via-violet-accent/25 to-transparent blur-2xl"
+                aria-hidden="true"></div>
+
+              <!-- Portrait Container -->
+              <div
+                class="relative rounded-xl p-2 bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant/70">
+                <div class="relative overflow-hidden rounded-lg aspect-[4/5] bg-dark-surface-container-lowest">
+                  <img src="assets/profile-home.gif"
+                    alt="Rahman Abror Zati profile animation" class="w-full h-full object-cover object-top">
+                  <div
+                    class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-dark-surface-container-lowest/80 to-transparent"
+                    aria-hidden="true"></div>
+                </div>
+
+                <!-- Floating Tech Element 1: Backend & Database -->
+                <div
+                  class="hidden sm:flex items-center gap-gutter-sm absolute -left-6 top-10 px-gutter-md py-2.5 rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-dark-outline-variant/70 shadow-lg">
+                  <span class="material-symbols-outlined text-title-lg text-electric-blue"
+                    aria-hidden="true">database</span>
+                  <div>
+                    <p class="font-label text-label-md text-dark-on-surface">Database &amp; API</p>
+                    <p class="font-mono text-mono-sm text-dark-on-surface-variant">Backend Systems</p>
+                  </div>
+                </div>
+
+                <!-- Floating Tech Element 2: GPA & Academic -->
+                <div
+                  class="hidden sm:flex items-center gap-gutter-sm absolute -right-4 bottom-8 px-gutter-md py-2.5 rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-dark-outline-variant/70 shadow-lg">
+                  <span class="material-symbols-outlined text-title-lg text-violet-accent"
+                    aria-hidden="true">analytics</span>
+                  <div>
+                    <p class="font-label text-label-md text-dark-on-surface">Data-Driven</p>
+                    <p class="font-mono text-mono-sm text-dark-secondary tabular-nums">GPA 3.81 / 4.00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="mt-12 md:mt-16 flex justify-center">
+          <a href="#about"
+            class="inline-flex flex-col items-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-md px-3 py-1">
+            <span class="font-mono text-mono-sm tracking-wide">Scroll to About Me</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">keyboard_arrow_down</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- C. ABOUT ME SECTION -->
+      <section id="about"
+        class="scroll-mt-24 max-w-6xl mx-auto px-page-margin py-section-sm md:py-section-lg border-t border-light-outline-variant/20 dark:border-dark-outline-variant/30">
+        <!-- Section Header -->
+        <div class="reveal-item mb-gutter-xl flex flex-col gap-gutter-xs">
+          <p class="font-mono text-mono-sm text-electric-blue">01 // Profile Overview</p>
+          <h2
+            class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+            About Me
+          </h2>
+        </div>
+
+        <!-- Two-Column Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left Column: Personal Description & Profile Photo -->
+          <div
+            class="lg:col-span-6 flex flex-col gap-gutter-lg p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container-low/80 backdrop-blur-md border border-light-outline-variant/40 dark:border-dark-outline-variant/50">
+            <div class="flex items-center gap-gutter-md">
+              <img src="assets/Profile.jpeg"
+                onerror="this.onerror=null; this.src='https://lh3.googleusercontent.com/aida/ALJJyrDG8fSQYKMHGmNnCvMZubjk4CZFQNbRmJMi3vubbGkn9sKpG-NckXxQhiq0bmrFWaE8rEmKFYmUg_hukmo1Wb2tBQpL3SWm3f8jlrGz0lpsDNiQjFwQtLaAvaQT2l4M-hu1aQFbUi4w7WTgT8g1s0fCYOLGRsDLXNyGkLII3SMUSvnw6JtOMeKsoUEd41u3sJdHCpdXB8D6sBP7wGzI9APBIU8uoEXnAteiosiBU7dpoteA2kT_-RE_ZUCd'"
+                alt="Rahman Abror Zati"
+                class="w-20 h-20 rounded-lg object-cover object-top border border-dark-outline-variant/70 shrink-0">
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Rahman Abror Zati
+                </h3>
+                <p class="font-label text-label-md text-dark-primary">S1 Teknik Informatika — UNESA</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <p
+                class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty leading-relaxed">
+                Perkenalkan, saya Rahman Abror Zati, mahasiswa S1 Teknik Informatika Universitas Negeri Surabaya. Saya
+                memiliki ketertarikan pada pengembangan web, backend development, database management, dan data
+                analysis.
+              </p>
+              <p
+                class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty leading-relaxed">
+                Saya memiliki pengalaman dalam mengembangkan aplikasi web, merancang struktur database, serta mengelola
+                dan memvalidasi data. Saya senang mempelajari teknologi baru dan membangun solusi digital yang dapat
+                membantu menyelesaikan permasalahan nyata.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Information Cards -->
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+            <!-- Card 1: Universitas -->
+            <article
+              class="sm:col-span-2 p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md interactive-card border border-light-outline-variant dark:border-dark-outline-variant/60 hover:border-electric-blue/60 transition-colors duration-state-change ease-state-change">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-dark-primary"
+                    aria-hidden="true">school</span>
+                  <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    Universitas</p>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Universitas Negeri
+                  Surabaya</h3>
+              </header>
+            </article>
+
+            <!-- Card 2: Major -->
+            <article
+              class="h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md interactive-card border border-light-outline-variant dark:border-dark-outline-variant/60 hover:border-electric-blue/60 transition-colors duration-state-change ease-state-change">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-dark-secondary"
+                    aria-hidden="true">code</span>
+                  <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    Major</p>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Informatics
+                  Engineering</h3>
+              </header>
+            </article>
+
+            <!-- Card 3: Current Status -->
+            <article
+              class="h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md interactive-card border border-light-outline-variant dark:border-dark-outline-variant/60 hover:border-electric-blue/60 transition-colors duration-state-change ease-state-change">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-dark-primary"
+                    aria-hidden="true">badge</span>
+                  <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    Current Status</p>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Undergraduate
+                  Student</h3>
+              </header>
+            </article>
+
+            <!-- Card 4: Location -->
+            <article
+              class="h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md interactive-card border border-light-outline-variant dark:border-dark-outline-variant/60 hover:border-electric-blue/60 transition-colors duration-state-change ease-state-change">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-dark-secondary"
+                    aria-hidden="true">location_on</span>
+                  <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    Location</p>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Indonesia</h3>
+              </header>
+            </article>
+
+            <!-- Card 5: GPA -->
+            <article
+              class="h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md interactive-card border border-electric-blue/40 hover:border-electric-blue transition-colors duration-state-change ease-state-change">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-dark-primary"
+                    aria-hidden="true">workspace_premium</span>
+                  <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    GPA</p>
+                </div>
+                <h3 class="font-mono text-title-md text-dark-primary tabular-nums">3.81 / 4.00</h3>
+              </header>
+            </article>
+          </div>
+        </div>
+
+        <!-- B. EDUCATION TIMELINE (Inside About) -->
+        <div
+          class="mt-section-sm md:mt-section-lg pt-section-sm border-t border-light-outline-variant/20 dark:border-dark-outline-variant/30">
+          <div class="mb-gutter-xl flex flex-col gap-gutter-xs">
+            <p class="font-mono text-mono-sm text-dark-secondary">Academic Background</p>
+            <h3
+              class="font-headline text-headline-md md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+              Education Journey
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Perjalanan pendidikan dan pencapaian akademik saya.
+            </p>
+          </div>
+
+          <!-- Vertical Timeline -->
+          <div class="relative pl-6 sm:pl-8 border-l-2 border-dark-outline-variant/60 flex flex-col gap-gutter-xl">
+            <!-- 01: Universitas Negeri Surabaya -->
+            <div class="relative group">
+              <!-- Timeline Node -->
+              <div
+                class="absolute -left-[35px] sm:-left-[43px] top-6 w-5 h-5 rounded-full bg-dark-background border-2 border-electric-blue flex items-center justify-center">
+                <span class="w-2 h-2 rounded-full bg-electric-blue"></span>
+              </div>
+
+              <article
+                class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md interactive-card border border-light-outline-variant dark:border-dark-outline-variant/60 hover:border-electric-blue/70 transition-colors duration-state-change ease-state-change">
+                <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-gutter-md mb-gutter-md">
+                  <div class="flex items-start gap-gutter-md">
+                    <!-- Institution Icon -->
+                    <div
+                      class="w-12 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 flex items-center justify-center text-dark-primary shrink-0"
+                      title="Universitas Negeri Surabaya">
+                      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance</span>
+                    </div>
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-mono-sm text-electric-blue">01 // S1 / Undergraduate</span>
+                      <h4 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">
+                        Universitas Negeri Surabaya
+                      </h4>
+                      <p class="font-title text-title-md text-dark-on-surface-variant">
+                        Program Studi Teknik Informatika
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Period Badge -->
+                  <span
+                    class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-dark-surface-container-high border border-dark-outline-variant/60 font-mono text-mono-sm text-dark-primary shrink-0">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">calendar_today</span>
+                    <span>Agustus 2024 – April 2028 (Expected)</span>
+                  </span>
+                </div>
+
+                <!-- Score / GPA & Achievements -->
+                <div class="pt-gutter-md border-t border-dark-outline-variant/40 flex flex-col gap-gutter-md">
+                  <div
+                    class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-1.5 rounded-md bg-electric-blue/15 border border-electric-blue/30">
+                    <span class="material-symbols-outlined text-title-md text-dark-primary"
+                      aria-hidden="true">workspace_premium</span>
+                    <span class="font-label text-label-lg text-dark-on-surface">IPK:</span>
+                    <span class="font-mono text-label-lg text-dark-primary tabular-nums">3.81 / 4.00</span>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <p class="font-label text-label-md text-dark-on-surface-variant">Pencapaian:</p>
+                    <ul class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
+                          aria-hidden="true">verified</span>
+                        <span>Sertifikat KSI-2025 Bidang Matematika</span>
+                      </li>
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
+                          aria-hidden="true">verified</span>
+                        <span>Sertifikat KSI-2025 Bidang Bahasa Inggris</span>
+                      </li>
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
+                          aria-hidden="true">verified</span>
+                        <span>Sertifikat KSI-2025 Bidang Sejarah</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- 02: SMK Islam Krembung -->
+            <div class="relative group">
+              <!-- Timeline Node -->
+              <div
+                class="absolute -left-[35px] sm:-left-[43px] top-6 w-5 h-5 rounded-full bg-dark-background border-2 border-violet-accent flex items-center justify-center">
+                <span class="w-2 h-2 rounded-full bg-violet-accent"></span>
+              </div>
+
+              <article
+                class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md interactive-card border border-light-outline-variant dark:border-dark-outline-variant/60 hover:border-violet-accent/70 transition-colors duration-state-change ease-state-change">
+                <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-gutter-md mb-gutter-md">
+                  <div class="flex items-start gap-gutter-md">
+                    <!-- Institution Icon -->
+                    <div
+                      class="w-12 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 flex items-center justify-center text-dark-secondary shrink-0"
+                      title="SMK Islam Krembung">
+                      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+                    </div>
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-mono-sm text-dark-secondary">02 // Vocational High School</span>
+                      <h4 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">
+                        SMK Islam Krembung
+                      </h4>
+                      <p class="font-title text-title-md text-dark-on-surface-variant">
+                        Jurusan Teknik Komputer
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Period Badge -->
+                  <span
+                    class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-dark-surface-container-high border border-dark-outline-variant/60 font-mono text-mono-sm text-dark-secondary shrink-0">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">calendar_today</span>
+                    <span>Juni 2021 – Mei 2024</span>
+                  </span>
+                </div>
+
+                <!-- Score & Achievements -->
+                <div class="pt-gutter-md border-t border-dark-outline-variant/40 flex flex-col gap-gutter-md">
+                  <div
+                    class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-1.5 rounded-md bg-dark-secondary-container/40 border border-violet-accent/40">
+                    <span class="material-symbols-outlined text-title-md text-dark-secondary"
+                      aria-hidden="true">grade</span>
+                    <span class="font-label text-label-lg text-dark-on-surface">Nilai Akhir:</span>
+                    <span class="font-mono text-label-lg text-dark-secondary tabular-nums">89.16 / 100</span>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <p class="font-label text-label-md text-dark-on-surface-variant">Pencapaian:</p>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-sm">
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5"
+                          aria-hidden="true">emoji_events</span>
+                        <span>Medali Emas Tingkat Nasional ONSB-2024 Bidang Informatika</span>
+                      </li>
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5"
+                          aria-hidden="true">emoji_events</span>
+                        <span>Medali Emas Tingkat Nasional POSN-2024 Bidang Informatika</span>
+                      </li>
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5"
+                          aria-hidden="true">emoji_events</span>
+                        <span>Medali Emas Tingkat Nasional POSN-2024 Bidang Bahasa Indonesia</span>
+                      </li>
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
+                          aria-hidden="true">verified</span>
+                        <span>Sertifikat TOEFL</span>
+                      </li>
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
+                          aria-hidden="true">verified</span>
+                        <span>Sertifikat Uji Kompetensi Berbasis Fiber Optic</span>
+                      </li>
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
+                          aria-hidden="true">verified</span>
+                        <span>Sertifikat Uji Kompetensi Keahlian</span>
+                      </li>
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
+                          aria-hidden="true">verified</span>
+                        <span>Sertifikat PKL PT Telkom Indonesia</span>
+                      </li>
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
+                          aria-hidden="true">verified</span>
+                        <span>Sertifikat Makesta IPNU IPPNU</span>
+                      </li>
+                      <li
+                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
+                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
+                          aria-hidden="true">verified</span>
+                        <span>Sertifikat Tahfidzul Qur'an</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. UNIFIED PORTFOLIO SECTION (Interactive 3-Folder System) -->
+      <section id="portfolio"
+        class="scroll-mt-24 max-w-6xl mx-auto px-page-margin py-section-sm md:py-section-lg border-t border-light-outline-variant/20 dark:border-dark-outline-variant/30">
+        <!-- Main Section Header -->
+        <div class="reveal-item mb-gutter-xl flex flex-col gap-gutter-xs">
+          <p class="font-mono text-mono-sm text-electric-blue">02 // Capabilities &amp; Work</p>
+          <h2
+            class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+            Portfolio
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose">
+            Explore my technical skills, projects, and professional experiences. Klik salah satu folder interaktif di
+            bawah untuk membuka detailnya.
+          </p>
+        </div>
+
+        <!-- React Interactive Folder System Mount -->
+        <div id="portfolio-folders-root" class="min-h-[360px]"></div>
+      </section>
+
+      <!-- E. CONTACT SECTION -->
+      <section id="contact"
+        class="scroll-mt-24 max-w-6xl mx-auto px-page-margin py-section-sm md:py-section-lg border-t border-light-outline-variant/20 dark:border-dark-outline-variant/30">
+        <div class="reveal-item mb-gutter-xl flex flex-col gap-gutter-xs">
+          <p class="font-mono text-mono-sm text-electric-blue">03 // Get In Touch</p>
+          <h2
+            class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+            Contact
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose">
+            Tertarik untuk berkolaborasi, berdiskusi proyek, atau peluang karier? Silakan hubungi saya melalui informasi
+            di bawah ini atau kirim pesan langsung.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Contact Information Cards -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <a href="mailto:rahmanabror18@gmail.com"
+              class="group p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md interactive-card border border-dark-outline-variant/60 hover:border-electric-blue transition-colors duration-state-change flex items-center gap-gutter-md">
+              <div
+                class="w-12 h-12 rounded-md bg-dark-surface-container-high flex items-center justify-center text-dark-primary shrink-0 card-icon">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-label text-label-md text-dark-on-surface-variant">Email</p>
+                <p class="font-title text-title-md text-dark-on-surface truncate">rahmanabror18@gmail.com</p>
+              </div>
+            </a>
+
+            <a href="https://github.com/019RahmanAbrorZati" target="_blank" rel="noopener noreferrer"
+              class="group p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md interactive-card border border-dark-outline-variant/60 hover:border-violet-accent transition-colors duration-state-change flex items-center gap-gutter-md">
+              <div
+                class="w-12 h-12 rounded-md bg-dark-surface-container-high flex items-center justify-center text-dark-secondary shrink-0 card-icon">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">code</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-label text-label-md text-dark-on-surface-variant">GitHub</p>
+                <p class="font-title text-title-md text-dark-on-surface truncate">github.com/019RahmanAbrorZati</p>
+              </div>
+            </a>
+
+            <a href="tel:089514807249"
+              class="group p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container/75 backdrop-blur-md interactive-card border border-dark-outline-variant/60 hover:border-electric-blue transition-colors duration-state-change flex items-center gap-gutter-md">
+              <div
+                class="w-12 h-12 rounded-md bg-dark-surface-container-high flex items-center justify-center text-dark-primary shrink-0 card-icon">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+              </div>
+              <div>
+                <p class="font-label text-label-md text-dark-on-surface-variant">Phone / WhatsApp</p>
+                <p class="font-mono text-title-md text-dark-on-surface tabular-nums">089514807249</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Contact Form -->
+          <div
+            class="lg:col-span-7 p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container-low/80 backdrop-blur-md border border-dark-outline-variant/60">
+            <form id="contact-form" onsubmit="handleContactSubmit(event)" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="contact-name" class="font-label text-label-md text-dark-on-surface">Nama Lengkap</label>
+                  <input id="contact-name" name="name" type="text" required placeholder="Masukkan nama Anda"
+                    class="w-full px-gutter-md py-2.5 rounded-md bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-outline focus:border-electric-blue focus:ring-electric-blue font-body text-body-md">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="contact-email" class="font-label text-label-md text-dark-on-surface">Email</label>
+                  <input id="contact-email" name="email" type="email" required placeholder="nama@email.com"
+                    class="w-full px-gutter-md py-2.5 rounded-md bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-outline focus:border-electric-blue focus:ring-electric-blue font-body text-body-md">
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="contact-subject" class="font-label text-label-md text-dark-on-surface">Subjek</label>
+                <input id="contact-subject" name="subject" type="text" required
+                  placeholder="Kolaborasi proyek / Tawaran kerja"
+                  class="w-full px-gutter-md py-2.5 rounded-md bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-outline focus:border-electric-blue focus:ring-electric-blue font-body text-body-md">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="contact-message" class="font-label text-label-md text-dark-on-surface">Pesan</label>
+                <textarea id="contact-message" name="message" rows="4" required
+                  placeholder="Tulis pesan Anda di sini..."
+                  class="w-full px-gutter-md py-2.5 rounded-md bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-outline focus:border-electric-blue focus:ring-electric-blue font-body text-body-md"></textarea>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-2">
+                <p id="contact-feedback" class="hidden font-label text-label-md text-success">Pesan Anda berhasil
+                  disiapkan. Membuka aplikasi email...</p>
+                <button type="submit"
+                  class="ml-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span>Kirim Pesan</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer
+      class="relative z-10 border-t border-light-outline-variant/20 dark:border-dark-outline-variant/30 py-gutter-xl">
+      <div
+        class="max-w-6xl mx-auto px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          © 2026 Rahman Abror Zati. Teknik Informatika, Universitas Negeri Surabaya.
+        </p>
+        <span class="font-mono text-mono-sm text-dark-primary">RAZ. // Portfolio</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- CV Preview Modal -->
+  <div id="cv-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-dark-surface-container-lowest/80 backdrop-blur-sm"
+    role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
+    <div
+      class="w-full max-w-md p-gutter-lg rounded-lg bg-dark-surface-container border border-dark-outline-variant shadow-2xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 id="cv-modal-title" class="font-title text-title-lg text-dark-on-surface">Curriculum Vitae</h3>
+        <button type="button" onclick="closeCvModal()" aria-label="Close modal"
+          class="w-8 h-8 rounded-md inline-flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-high">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-md text-dark-on-surface-variant">
+        Rahman Abror Zati — Mahasiswa Teknik Informatika &amp; Backend/Web Developer (IPK 3.81 / 4.00).
+      </p>
+      <div class="flex items-center justify-end gap-gutter-sm">
+        <button type="button" onclick="closeCvModal()"
+          class="px-gutter-md py-2 rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg">
+          Tutup
+        </button>
+        <a href="assets/Rahman Abror Zati-resume.pdf" target="_blank" download="Rahman_Abror_Zati_CV.pdf"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-md bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+          <span>Unduh CV PDF</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Details Modal -->
+  <div id="project-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-dark-surface-container-lowest/80 backdrop-blur-sm"
+    role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <div
+      class="w-full max-w-2xl max-h-[90vh] overflow-y-auto p-gutter-lg rounded-lg bg-dark-surface-container border
+      border-dark-outline-variant shadow-2xl flex flex-col gap-gutter-md">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <p id="project-modal-category" class="font-mono text-mono-sm text-electric-blue"></p>
+          <h3 id="project-modal-title" class="font-title text-title-lg text-dark-on-surface"></h3>
+        </div>
+        <button type="button" onclick="closeProjectModal()" aria-label="Close modal"
+          class="w-8 h-8 rounded-md inline-flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-high shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Project Gallery Section -->
+      <div id="project-modal-gallery-wrap" class="hidden flex flex-col gap-gutter-xs">
+        <p class="font-label text-label-md text-dark-on-surface">Screenshot Aplikasi:</p>
+        <div id="project-modal-gallery" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-sm"></div>
+      </div>
+
+      <p id="project-modal-desc" class="font-body text-body-md text-dark-on-surface-variant"></p>
+      <div>
+        <p class="font-label text-label-md text-dark-on-surface mb-gutter-xs">Fitur Utama:</p>
+        <ul id="project-modal-features"
+          class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+        </ul>
+      </div>
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant/40">
+        <button type="button" onclick="closeProjectModal()"
+          class="px-gutter-md py-2 rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg">
+          Tutup
+        </button>
+        <a id="project-modal-github" href="#" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-md bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+          <span>Lihat di GitHub</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript logic & React components -->
+  <script src="script.js"></script>
+</body>
+
+</html>

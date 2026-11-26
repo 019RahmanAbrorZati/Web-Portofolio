@@ -1,0 +1,314 @@
+/* Custom Stylesheet & Animations for Rahman Abror Zati Portfolio */
+
+.material-symbols-outlined, 
+.material-symbols-rounded, 
+.material-symbols-sharp, 
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@keyframes blink-cursor {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.typing-cursor {
+  animation: blink-cursor 1s infinite;
+}
+
+/* Interactive Card Hover Animations */
+.interactive-card {
+  transition: transform 320ms cubic-bezier(0.2, 0, 0, 1), border-color 320ms ease, box-shadow 320ms ease;
+}
+
+.interactive-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(59, 130, 246, 0.75);
+  box-shadow: 0 14px 34px -10px rgba(59, 130, 246, 0.25), 0 4px 16px -6px rgba(139, 92, 246, 0.18);
+}
+
+.interactive-card:hover .card-icon {
+  transform: scale(1.12);
+}
+
+.card-icon {
+  transition: transform 280ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Scroll Reveal Animations */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 550ms cubic-bezier(0.2, 0, 0, 1), transform 550ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* GooeyNav Particle & Pill Animations */
+@keyframes gooey-particle {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(0);
+    opacity: 0;
+  }
+}
+
+.gooey-particle {
+  animation: gooey-particle var(--dur, 600ms) cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+/* 3D Glassmorphic Folder */
+.folder-stage {
+  perspective: 900px;
+}
+
+.folder-flap {
+  transform-origin: bottom center;
+  transition: transform 380ms cubic-bezier(0.2, 0, 0, 1), box-shadow 380ms ease;
+}
+
+.folder-paper {
+  transition: transform 380ms cubic-bezier(0.2, 0, 0, 1), opacity 300ms ease;
+}
+
+.folder-panel-enter {
+  animation: panel-enter 360ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@keyframes panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Animated Background Aurora Orbs & Cyber Grid */
+.bg-orb {
+  position: absolute;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.bg-orb-1 {
+  top: -10%;
+  right: -5%;
+  width: 520px;
+  height: 520px;
+  animation: float-orb-1 18s ease-in-out infinite alternate;
+}
+
+.bg-orb-2 {
+  top: 35%;
+  left: -8%;
+  width: 580px;
+  height: 580px;
+  animation: float-orb-2 24s ease-in-out infinite alternate;
+}
+
+.bg-orb-3 {
+  bottom: 5%;
+  right: 15%;
+  width: 480px;
+  height: 480px;
+  animation: float-orb-3 20s ease-in-out infinite alternate;
+}
+
+.bg-orb-4 {
+  bottom: 40%;
+  right: -10%;
+  width: 420px;
+  height: 420px;
+  animation: float-orb-4 22s ease-in-out infinite alternate;
+}
+
+@keyframes float-orb-1 {
+  0% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translate(-90px, 110px) scale(1.22) rotate(45deg);
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate(-140px, 40px) scale(0.95) rotate(90deg);
+    opacity: 0.25;
+  }
+}
+
+@keyframes float-orb-2 {
+  0% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate(120px, -80px) scale(1.28) rotate(-40deg);
+    opacity: 0.38;
+  }
+  100% {
+    transform: translate(80px, 90px) scale(1.05) rotate(-80deg);
+    opacity: 0.22;
+  }
+}
+
+@keyframes float-orb-3 {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.18;
+  }
+  50% {
+    transform: translate(-110px, -90px) scale(1.25);
+    opacity: 0.32;
+  }
+  100% {
+    transform: translate(70px, -60px) scale(0.9);
+    opacity: 0.2;
+  }
+}
+
+@keyframes float-orb-4 {
+  0% {
+    transform: translate(0, 0) scale(0.9);
+    opacity: 0.18;
+  }
+  50% {
+    transform: translate(-100px, 70px) scale(1.2);
+    opacity: 0.3;
+  }
+  100% {
+    transform: translate(-60px, -80px) scale(1);
+    opacity: 0.22;
+  }
+}
+
+/* Subtle Cyber Tech Grid Pattern with Floating Animation */
+.bg-cyber-grid {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(to right, rgba(59, 130, 246, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.065) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 85% 70% at 50% 35%, #000 40%, transparent 85%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 70% at 50% 35%, #000 40%, transparent 85%);
+  animation: grid-drift 35s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes grid-drift {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 48px 48px;
+  }
+}
+
+/* Logo RAZ Count-Up & Lock Animation */
+.logo-digit {
+  display: inline-block;
+  min-width: 0.65em;
+  text-align: center;
+  transition: transform 120ms cubic-bezier(0.2, 0, 0, 1), color 180ms ease, text-shadow 180ms ease;
+}
+
+.logo-digit.counting {
+  color: #3b82f6;
+  text-shadow: 0 0 12px rgba(59, 130, 246, 0.65);
+  transform: translateY(-2px);
+}
+
+.logo-digit.locked {
+  animation: digit-lock 350ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@keyframes digit-lock {
+  0% {
+    transform: scale(1.22) translateY(-3px);
+    color: #60a5fa;
+    text-shadow: 0 0 16px rgba(59, 130, 246, 0.85);
+  }
+  50% {
+    transform: scale(0.96) translateY(1px);
+  }
+  100% {
+    transform: scale(1) translateY(0);
+    color: inherit;
+    text-shadow: none;
+  }
+}
+
+@keyframes dot-ping {
+  0%, 100% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+  50% {
+    transform: scale(1.4);
+    filter: brightness(1.5) drop-shadow(0 0 8px #3b82f6);
+  }
+}
+
+.logo-dot-ping {
+  animation: dot-ping 400ms ease-out;
+}
+
+/* Reduced Motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html { 
+    scroll-behavior: auto !important; 
+  }
+  .interactive-card, 
+  .card-icon, 
+  .reveal-item, 
+  .folder-flap, 
+  .folder-paper, 
+  .gooey-particle, 
+  .folder-panel-enter, 
+  .typing-cursor,
+  .bg-orb,
+  .bg-cyber-grid,
+  .logo-digit,
+  .logo-digit.counting,
+  .logo-digit.locked,
+  .logo-dot-ping {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Custom scrollbar for Project Details Modal */
+#project-modal > div::-webkit-scrollbar {
+  width: 6px;
+}
+#project-modal > div::-webkit-scrollbar-track {
+  background: rgba(11, 19, 38, 0.6);
+  border-radius: 999px;
+}
+#project-modal > div::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.4);
+  border-radius: 999px;
+}
+#project-modal > div::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.7);
+}
