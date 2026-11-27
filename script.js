@@ -115,6 +115,7 @@ window.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
     closeCvModal();
     closeProjectModal();
+    closeCertificateModal();
   }
 });
 const cvModalEl = document.getElementById('cv-modal');
@@ -127,6 +128,12 @@ const projModalEl = document.getElementById('project-modal');
 if (projModalEl) {
   projModalEl.addEventListener('click', (e) => {
     if (e.target === projModalEl) closeProjectModal();
+  });
+}
+const certModalEl = document.getElementById('certificate-modal');
+if (certModalEl) {
+  certModalEl.addEventListener('click', (e) => {
+    if (e.target === certModalEl) closeCertificateModal();
   });
 }
 
@@ -280,6 +287,52 @@ function openProjectModal(key) {
 }
 function closeProjectModal() {
   const modal = document.getElementById('project-modal');
+  if (modal) modal.classList.add('hidden');
+}
+
+// 6b. Certificate Preview Modal data & helpers
+const certificatesData = {
+  matematika: {
+    title: 'Sertifikat KSI-2025 Bidang Matematika',
+    event: 'Kompetisi Sains Indonesia — Hari Ulang Tahun Puskanas (KSI-HP) 2025',
+    role: 'Peserta Aktif • Jenjang Perguruan Tinggi (Universitas Negeri Surabaya)',
+    img: 'assets/sertifikat-ksi-matematika.jpg'
+  },
+  inggris: {
+    title: 'Sertifikat KSI-2025 Bidang Bahasa Inggris',
+    event: 'Kompetisi Sains Indonesia — Hari Ulang Tahun Puskanas (KSI-HP) 2025',
+    role: 'Peserta Aktif • Jenjang Perguruan Tinggi (Universitas Negeri Surabaya)',
+    img: 'assets/sertifikat-ksi-inggris.jpg'
+  },
+  sejarah: {
+    title: 'Sertifikat KSI-2025 Bidang Sejarah',
+    event: 'Kompetisi Sains Indonesia — Hari Ulang Tahun Puskanas (KSI-HP) 2025',
+    role: 'Peserta Aktif • Jenjang Perguruan Tinggi (Universitas Negeri Surabaya)',
+    img: 'assets/sertifikat-ksi-sejarah.jpg'
+  }
+};
+
+function openCertificateModal(key) {
+  const data = certificatesData[key];
+  if (!data) return;
+  const titleEl = document.getElementById('certificate-modal-title');
+  const descEl = document.getElementById('certificate-modal-desc');
+  const imgEl = document.getElementById('certificate-modal-img');
+  const linkEl = document.getElementById('certificate-modal-link');
+  const modalEl = document.getElementById('certificate-modal');
+
+  if (titleEl) titleEl.textContent = data.title;
+  if (descEl) descEl.textContent = `${data.event} — ${data.role}`;
+  if (imgEl) {
+    imgEl.setAttribute('src', data.img);
+    imgEl.setAttribute('alt', data.title);
+  }
+  if (linkEl) linkEl.setAttribute('href', data.img);
+  if (modalEl) modalEl.classList.remove('hidden');
+}
+
+function closeCertificateModal() {
+  const modal = document.getElementById('certificate-modal');
   if (modal) modal.classList.add('hidden');
 }
 
@@ -439,11 +492,10 @@ function handleContactSubmit(e) {
       e('nav', {
         ref: navRef,
         'aria-label': 'Primary Navigation',
-        className: `relative flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded-full ${
-          frame
+        className: `relative flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded-full ${frame
             ? 'bg-dark-surface-container-low/80 backdrop-blur-md border border-dark-outline-variant/60 shadow-inner'
             : ''
-        }`
+          }`
       },
         // Gooey Blob Layer
         e('div', {
@@ -488,13 +540,12 @@ function handleContactSubmit(e) {
             onClick: (evt) => handleSelect(idx, item, evt),
             onMouseEnter: () => setHoveredIndex(idx),
             onMouseLeave: () => setHoveredIndex(null),
-            className: `relative z-10 px-gutter-md ${size === 'md' ? 'py-1.5' : 'py-2'} rounded-full font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary ${
-              isActive
+            className: `relative z-10 px-gutter-md ${size === 'md' ? 'py-1.5' : 'py-2'} rounded-full font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary ${isActive
                 ? 'text-dark-on-primary-container'
                 : isHovered
                   ? 'text-dark-on-surface bg-dark-surface-container/50'
                   : 'text-dark-on-surface-variant hover:text-dark-on-surface'
-            }`
+              }`
           }, item.label);
         })
       )
@@ -673,7 +724,6 @@ function handleContactSubmit(e) {
           { name: 'JavaScript', icon: 'javascript' },
           { name: 'HTML', icon: 'html' },
           { name: 'CSS', icon: 'css' },
-          { name: 'SQL', icon: 'query_stats' }
         ]
       },
       {
@@ -1015,11 +1065,10 @@ function handleContactSubmit(e) {
               key: f.id,
               type: 'button',
               onClick: () => setActiveFolder(f.id),
-              className: `inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-md font-label text-label-lg transition-colors duration-state-change cursor-pointer ${
-                activeFolder === f.id
+              className: `inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-md font-label text-label-lg transition-colors duration-state-change cursor-pointer ${activeFolder === f.id
                   ? 'bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container'
                   : 'bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface'
-              }`
+                }`
             },
               e('span', { className: 'material-symbols-outlined text-title-md', 'aria-hidden': 'true' }, f.icon),
               e('span', null, f.label)

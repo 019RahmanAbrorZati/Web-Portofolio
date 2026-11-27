@@ -297,18 +297,22 @@
   }
 }
 
-/* Custom scrollbar for Project Details Modal */
-#project-modal > div::-webkit-scrollbar {
+/* Custom scrollbar for Modals (Project Details & Certificate Preview) */
+#project-modal > div::-webkit-scrollbar,
+#certificate-modal > div::-webkit-scrollbar {
   width: 6px;
 }
-#project-modal > div::-webkit-scrollbar-track {
+#project-modal > div::-webkit-scrollbar-track,
+#certificate-modal > div::-webkit-scrollbar-track {
   background: rgba(11, 19, 38, 0.6);
   border-radius: 999px;
 }
-#project-modal > div::-webkit-scrollbar-thumb {
+#project-modal > div::-webkit-scrollbar-thumb,
+#certificate-modal > div::-webkit-scrollbar-thumb {
   background: rgba(59, 130, 246, 0.4);
   border-radius: 999px;
 }
-#project-modal > div::-webkit-scrollbar-thumb:hover {
+#project-modal > div::-webkit-scrollbar-thumb:hover,
+#certificate-modal > div::-webkit-scrollbar-thumb:hover {
   background: rgba(59, 130, 246, 0.7);
 }
