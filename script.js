@@ -137,18 +137,48 @@ const projectsData = {
     title: 'Sistem Informasi Manajemen Sarana dan Prasarana SDN 1 Wonomulyo',
     desc: 'Aplikasi web manajemen aset sekolah untuk menggantikan proses pencatatan inventaris manual. Tech Stack: PHP, MySQL, PDO, FPDF, XAMPP.',
     features: [
-      'CRUD data aset',
-      'Peminjaman dan pengembalian',
-      'Pencatatan kerusakan',
-      'Berita acara penghapusan aset',
-      'Autentikasi admin',
-      'Laporan inventaris PDF'
+      'Autentikasi admin sekolah berbasis sesi aman',
+      'Ringkasan dasbor status aset & statistik real-time',
+      'CRUD data inventaris aset dengan filter kategori & kondisi',
+      'Sirkulasi peminjaman dan pengembalian barang inventaris',
+      'Pencatatan kerusakan barang (laporan tingkat kerusakan)',
+      'Pengelolaan dokumen berita acara penghapusan aset',
+      'Rekapitulasi sarana prasarana & export laporan PDF akreditasi',
+      'Pengelolaan master data kategori dan ruang penyimpanan'
     ],
     github: 'https://github.com/019RahmanAbrorZati',
     images: [
       {
-        src: 'https://lh3.googleusercontent.com/aida/ALJJyrD17Mp9WjrgaKrv7uAJ39o65TgPnkSqhLEq_W9k7J6sPLeZmhIUDzaWc0Kqo6CCnTYgAo_gN37F70jijWxOX-BbokY1jvu7pwMD21lyXqccljMavEoKKbFguJGVqKdNvkOvDEMN7ix1RVe4omzxC9eoNFliUOo81d05YI8dx-qy54HD2hKAhPNq-byRomHhLpK8LONnCOzYoMr5RiY2wGY2-ACyulKyekwijV6wWcFAQCFCmVelyeSTyx0Tt2KZ',
-        caption: 'Sistem Informasi Manajemen Aset Sekolah'
+        src: 'assets/sarpras-1.png',
+        caption: 'Halaman Login — Autentikasi Admin Sekolah'
+      },
+      {
+        src: 'assets/sarpras-2.png',
+        caption: 'Ringkasan Dasbor — Statistik Aset & Status Inventaris'
+      },
+      {
+        src: 'assets/sarpras-3.png',
+        caption: 'Data Aset — Tabel Inventaris & Filter Kategori'
+      },
+      {
+        src: 'assets/sarpras-4.png',
+        caption: 'Peminjaman Aset — Sirkulasi & Riwayat Peminjaman'
+      },
+      {
+        src: 'assets/sarpras-5.png',
+        caption: 'Catat Kerusakan — Formulir Pelaporan Kerusakan Barang'
+      },
+      {
+        src: 'assets/sarpras-6.png',
+        caption: 'Berita Acara — Dokumen Penghapusan Aset Sekolah'
+      },
+      {
+        src: 'assets/sarpras-7.png',
+        caption: 'Laporan Akreditasi — Rekapitulasi & Export ke PDF'
+      },
+      {
+        src: 'assets/sarpras-8.png',
+        caption: 'Master Data — Manajemen Kategori & Ruang Penyimpanan'
       }
     ]
   },
@@ -706,7 +736,7 @@ function handleContactSubmit(e) {
         category: 'Web & Database',
         title: 'Sistem Informasi Manajemen Sarana dan Prasarana SDN 1 Wonomulyo',
         desc: 'Aplikasi web manajemen aset sekolah untuk menggantikan proses pencatatan inventaris manual.',
-        img: 'https://lh3.googleusercontent.com/aida/ALJJyrD17Mp9WjrgaKrv7uAJ39o65TgPnkSqhLEq_W9k7J6sPLeZmhIUDzaWc0Kqo6CCnTYgAo_gN37F70jijWxOX-BbokY1jvu7pwMD21lyXqccljMavEoKKbFguJGVqKdNvkOvDEMN7ix1RVe4omzxC9eoNFliUOo81d05YI8dx-qy54HD2hKAhPNq-byRomHhLpK8LONnCOzYoMr5RiY2wGY2-ACyulKyekwijV6wWcFAQCFCmVelyeSTyx0Tt2KZ',
+        img: 'assets/sarpras-2.png',
         stack: ['PHP', 'MySQL', 'PDO', 'FPDF', 'XAMPP'],
         features: ['CRUD data aset', 'Peminjaman & pengembalian', 'Laporan inventaris PDF'],
         github: 'https://github.com/019RahmanAbrorZati'

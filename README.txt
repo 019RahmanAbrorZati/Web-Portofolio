@@ -23,6 +23,7 @@ Portofolio web modern, responsif, dan interaktif untuk Rahman Abror Zati — Mah
 - `assets/profile.jpg` / `assets/Profile.jpeg` — Foto profil resmi Rahman Abror Zati (bagian About).
 - `assets/profile-home.gif` / `assets/profile-home.jpg` — Foto profil/animasi berjas almamater resmi (bagian Home).
 - `assets/rahman-abror-zati-cv.pdf` — Dokumen CV resmi yang terhubung dengan tombol "Download CV" dan modal CV.
+- `assets/sarpras-1.png` s/d `sarpras-8.png` — Screenshot resmi aplikasi SIM Sarana & Prasarana SDN 1 Wonomulyo (Login, Dashboard, Data Aset, Peminjaman, Catat Kerusakan, Berita Acara, Laporan Akreditasi PDF, Master Data).
 - `assets/skypulse-1.jpg` & `assets/skypulse-2.jpg` — Screenshot resmi aplikasi SkyPulse Weather Dashboard (tampilan cuaca utama & grafik prakiraan).
 - `assets/papanskor-1.jpg` s/d `papanskor-4.jpg` — Screenshot resmi aplikasi Papan Skor Arena (Mode Futsal, Sepak Bola, Basket, dan Bulu Tangkis).
 
