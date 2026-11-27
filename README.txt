@@ -26,7 +26,9 @@ Portofolio web modern, responsif, dan interaktif untuk Rahman Abror Zati — Mah
 - `assets/sarpras-1.png` s/d `sarpras-8.png` — Screenshot resmi aplikasi SIM Sarana & Prasarana SDN 1 Wonomulyo (Login, Dashboard, Data Aset, Peminjaman, Catat Kerusakan, Berita Acara, Laporan Akreditasi PDF, Master Data).
 - `assets/skypulse-1.jpg` & `assets/skypulse-2.jpg` — Screenshot resmi aplikasi SkyPulse Weather Dashboard (tampilan cuaca utama & grafik prakiraan).
 - `assets/papanskor-1.jpg` s/d `papanskor-4.jpg` — Screenshot resmi aplikasi Papan Skor Arena (Mode Futsal, Sepak Bola, Basket, dan Bulu Tangkis).
-- `assets/sertifikat-ksi-matematika.jpg`, `assets/sertifikat-ksi-inggris.jpg`, `assets/sertifikat-ksi-sejarah.jpg` — Berkas scan sertifikat resmi Kompetisi Sains Indonesia (KSI-HP 2025) bidang Matematika, Bahasa Inggris, dan Sejarah untuk modal interaktif bagian Education.
+- `assets/sertifikat-ksi-matematika.jpg`, `assets/sertifikat-ksi-inggris.jpg`, `assets/sertifikat-ksi-sejarah.jpg` — Berkas scan sertifikat resmi Kompetisi Sains Indonesia (KSI-HP 2025) bidang Matematika, Bahasa Inggris, dan Sejarah (Pendidikan UNESA).
+- `assets/sertifikat-onsb-informatika.jpg`, `assets/sertifikat-posn-informatika.jpg`, `assets/sertifikat-posn-indonesia.jpg` — Berkas scan piagam medali emas olimpiade sains nasional (ONSB 2024 & POSN 2024).
+- `assets/sertifikat-toefl.jpg`, `assets/sertifikat-fiber-optic.jpg`, `assets/sertifikat-ukk-tkj.jpg`, `assets/sertifikat-pkl-telkom.jpg`, `assets/sertifikat-makesta-ipnu.jpg`, `assets/sertifikat-tahfidz-quran.jpg` — Berkas scan sertifikat keahlian, uji kompetensi, TOEFL, magang Telkom, Makesta IPNU, dan Tahfidzul Qur'an (Pendidikan SMK Islam Krembung).
 
 ## Kustomisasi
 - Ganti `assets/profile.jpg` jika ingin memperbarui foto profil.

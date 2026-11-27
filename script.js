@@ -292,40 +292,127 @@ function closeProjectModal() {
 
 // 6b. Certificate Preview Modal data & helpers
 const certificatesData = {
+  // UNESA Certificates
   matematika: {
+    category: 'Pencapaian Akademik // Kompetisi Sains Nasional 2025',
     title: 'Sertifikat KSI-2025 Bidang Matematika',
     event: 'Kompetisi Sains Indonesia — Hari Ulang Tahun Puskanas (KSI-HP) 2025',
     role: 'Peserta Aktif • Jenjang Perguruan Tinggi (Universitas Negeri Surabaya)',
-    img: 'assets/sertifikat-ksi-matematika.jpg'
+    img: 'assets/sertifikat-ksi-matematika.jpg',
+    badge: 'Dokumen Terverifikasi Puskanas (No. 1817192/BHM-PUSKANAS/KSI-HP/I/2025)'
   },
   inggris: {
+    category: 'Pencapaian Akademik // Kompetisi Sains Nasional 2025',
     title: 'Sertifikat KSI-2025 Bidang Bahasa Inggris',
     event: 'Kompetisi Sains Indonesia — Hari Ulang Tahun Puskanas (KSI-HP) 2025',
     role: 'Peserta Aktif • Jenjang Perguruan Tinggi (Universitas Negeri Surabaya)',
-    img: 'assets/sertifikat-ksi-inggris.jpg'
+    img: 'assets/sertifikat-ksi-inggris.jpg',
+    badge: 'Dokumen Terverifikasi Puskanas (No. 1817193/BHM-PUSKANAS/KSI-HP/I/2025)'
   },
   sejarah: {
+    category: 'Pencapaian Akademik // Kompetisi Sains Nasional 2025',
     title: 'Sertifikat KSI-2025 Bidang Sejarah',
     event: 'Kompetisi Sains Indonesia — Hari Ulang Tahun Puskanas (KSI-HP) 2025',
     role: 'Peserta Aktif • Jenjang Perguruan Tinggi (Universitas Negeri Surabaya)',
-    img: 'assets/sertifikat-ksi-sejarah.jpg'
+    img: 'assets/sertifikat-ksi-sejarah.jpg',
+    badge: 'Dokumen Terverifikasi Puskanas (No. 1817194/BHM-PUSKANAS/KSI-HP/I/2025)'
+  },
+
+  // SMK Islam Krembung Certificates
+  onsb_informatika: {
+    category: 'Prestasi Kompetisi Nasional // Medali Emas',
+    title: 'Medali Emas Tingkat Nasional ONSB-2024 Bidang Informatika',
+    event: 'Olimpiade Nasional Sains dan Bahasa (ONSB) 2024 — Braindicator Indonesia',
+    role: 'Peraih Medali Emas (Predikat A+) • SMKS Islam Krembung',
+    img: 'assets/sertifikat-onsb-informatika.jpg',
+    badge: 'Dokumen Terverifikasi Braindicator (No. 1424356/P/BI/ONSB/I/2024)'
+  },
+  posn_informatika: {
+    category: 'Prestasi Kompetisi Nasional // Medali Emas',
+    title: 'Medali Emas Tingkat Nasional POSN-2024 Bidang Informatika',
+    event: 'Pekan Olimpiade Sains Nasional (POSN) 2024 — Yapresindo',
+    role: 'Peraih Medali Emas (Predikat A+) • SMKS Islam Krembung',
+    img: 'assets/sertifikat-posn-informatika.jpg',
+    badge: 'Dokumen Terverifikasi Yapresindo (No. 1441052/P/YPI/POSN/I/2024)'
+  },
+  posn_indonesia: {
+    category: 'Prestasi Kompetisi Nasional // Medali Emas',
+    title: 'Medali Emas Tingkat Nasional POSN-2024 Bidang Bahasa Indonesia',
+    event: 'Pekan Olimpiade Sains Nasional (POSN) 2024 — Yapresindo',
+    role: 'Peraih Medali Emas (Predikat A+) • SMKS Islam Krembung',
+    img: 'assets/sertifikat-posn-indonesia.jpg',
+    badge: 'Dokumen Terverifikasi Yapresindo (No. 1441054/P/YPI/POSN/I/2024)'
+  },
+  toefl: {
+    category: 'Kemahiran Bahasa Inggris // Sertifikat Kompetensi',
+    title: 'Sertifikat TOEFL Prediction Test (Score 530)',
+    event: 'Daily Bahasa Inggris & PT Daily Cipta Dwipa',
+    role: 'Listening: 60, Structure: 40, Reading: 59 — Total Score: 530',
+    img: 'assets/sertifikat-toefl.jpg',
+    badge: 'Dokumen Terverifikasi Daily Bahasa Inggris (No. B2.8199/daily.dcd/toefl/VII/2024)'
+  },
+  fiber_optic: {
+    category: 'Keahlian Teknis Jaringan // Sertifikat Industri',
+    title: 'Sertifikat Uji Kompetensi Berbasis Fiber Optic',
+    event: 'Ujian Kompetensi Instalasi Jaringan Berbasis Teknologi Fiber Optic — PT Sahid Digital Network',
+    role: 'Kualifikasi: Fiber Optic Tools, Terminasi, Splicing & OTDR Troubleshoot, Link Budget',
+    img: 'assets/sertifikat-fiber-optic.jpg',
+    badge: 'Sertifikasi Industri PT Sahid Digital Network (27 April 2024)'
+  },
+  ukk_tkj: {
+    category: 'Uji Kompetensi Keahlian SMK // Predikat Kompeten',
+    title: 'Sertifikat Uji Kompetensi Keahlian (UKK) Teknik Komputer dan Jaringan',
+    event: 'Uji Kompetensi Keahlian SMK Islam Krembung & PT Telkom Indonesia',
+    role: 'Troubleshooting Keamanan Jaringan Pada Jaringan WAN — Predikat: KOMPETEN',
+    img: 'assets/sertifikat-ukk-tkj.jpg',
+    badge: 'Terverifikasi SMK Islam Krembung & Telkom Indonesia (No. 032/UKK/TKJ/III/2024)'
+  },
+  pkl_telkom: {
+    category: 'Pengalaman Industri // Praktek Kerja Lapangan',
+    title: 'Sertifikat PKL PT Telkom Indonesia (Witel Sidoarjo)',
+    event: 'Praktek Kerja Industri (Prakerin) — PT Telekomunikasi Indonesia, Tbk.',
+    role: 'Periode 10 Januari 2023 – 26 Juni 2023 — Predikat: SANGAT BAIK',
+    img: 'assets/sertifikat-pkl-telkom.jpg',
+    badge: 'Terverifikasi PT Telekomunikasi Indonesia, Tbk. Witel Sidoarjo'
+  },
+  makesta_ipnu: {
+    category: 'Kaderisasi & Organisasi Pelajar // Sertifikat Kelulusan',
+    title: 'Sertifikat Masa Kesetiaan Anggota (MAKESTA) IPNU',
+    event: 'Pimpinan Cabang Ikatan Pelajar Nahdlatul Ulama (IPNU) Kabupaten Sidoarjo',
+    role: 'Peserta LULUS Masa Kesetiaan Anggota — Sidoarjo',
+    img: 'assets/sertifikat-makesta-ipnu.jpg',
+    badge: 'Terverifikasi PC IPNU Kab. Sidoarjo (No. 952/XXVII/MAKESTA/7354/XII/2022)'
+  },
+  tahfidz_quran: {
+    category: 'Pencapaian Keagamaan // Tahfidzul Qur\'an',
+    title: 'Piagam Penghargaan Tahfidzul Qur\'an (2 Juz)',
+    event: 'Program Tahfidzul Qur\'an Yayasan SMP/SMK Islam Krembung',
+    role: 'Hafal Al-Qur\'an sebanyak 2 (dua) Juz dengan predikat Cukup',
+    img: 'assets/sertifikat-tahfidz-quran.jpg',
+    badge: 'Terverifikasi Yayasan SMP/SMK Islam Krembung (No. 122/BPPM.NU/S/V/2021)'
   }
 };
 
 function openCertificateModal(key) {
   const data = certificatesData[key];
   if (!data) return;
+  const categoryEl = document.getElementById('certificate-modal-category');
   const titleEl = document.getElementById('certificate-modal-title');
   const descEl = document.getElementById('certificate-modal-desc');
   const imgEl = document.getElementById('certificate-modal-img');
   const linkEl = document.getElementById('certificate-modal-link');
+  const badgeEl = document.getElementById('certificate-modal-badge');
   const modalEl = document.getElementById('certificate-modal');
 
+  if (categoryEl) categoryEl.textContent = data.category || 'Pencapaian // Sertifikat Resmi';
   if (titleEl) titleEl.textContent = data.title;
   if (descEl) descEl.textContent = `${data.event} — ${data.role}`;
   if (imgEl) {
     imgEl.setAttribute('src', data.img);
     imgEl.setAttribute('alt', data.title);
+  }
+  if (badgeEl) {
+    badgeEl.textContent = data.badge || 'Dokumen Terverifikasi Resmi';
   }
   if (linkEl) linkEl.setAttribute('href', data.img);
   if (modalEl) modalEl.classList.remove('hidden');

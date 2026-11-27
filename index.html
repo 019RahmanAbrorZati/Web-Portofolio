@@ -616,61 +616,88 @@
                   </div>
 
                   <div class="flex flex-col gap-gutter-xs">
-                    <p class="font-label text-label-md text-dark-on-surface-variant">Pencapaian:</p>
+                    <p class="font-label text-label-md text-dark-on-surface-variant">Pencapaian (klik sertifikat untuk melihat):</p>
                     <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-sm">
-                      <li
-                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
-                        <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5"
-                          aria-hidden="true">emoji_events</span>
-                        <span>Medali Emas Tingkat Nasional ONSB-2024 Bidang Informatika</span>
+                      <li>
+                        <button type="button" onclick="openCertificateModal('onsb_informatika')"
+                          class="w-full h-full text-left flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant hover:border-violet-accent/80 hover:text-dark-secondary hover:bg-dark-surface-container-high/60 transition-all duration-state-change group cursor-pointer">
+                          <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5 group-hover:scale-110 transition-transform"
+                            aria-hidden="true">emoji_events</span>
+                          <span class="flex-1">Medali Emas Tingkat Nasional ONSB-2024 Bidang Informatika</span>
+                          <span class="material-symbols-outlined text-title-md opacity-0 group-hover:opacity-100 transition-opacity text-violet-accent shrink-0 mt-0.5" aria-hidden="true">visibility</span>
+                        </button>
                       </li>
-                      <li
-                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
-                        <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5"
-                          aria-hidden="true">emoji_events</span>
-                        <span>Medali Emas Tingkat Nasional POSN-2024 Bidang Informatika</span>
+                      <li>
+                        <button type="button" onclick="openCertificateModal('posn_informatika')"
+                          class="w-full h-full text-left flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant hover:border-violet-accent/80 hover:text-dark-secondary hover:bg-dark-surface-container-high/60 transition-all duration-state-change group cursor-pointer">
+                          <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5 group-hover:scale-110 transition-transform"
+                            aria-hidden="true">emoji_events</span>
+                          <span class="flex-1">Medali Emas Tingkat Nasional POSN-2024 Bidang Informatika</span>
+                          <span class="material-symbols-outlined text-title-md opacity-0 group-hover:opacity-100 transition-opacity text-violet-accent shrink-0 mt-0.5" aria-hidden="true">visibility</span>
+                        </button>
                       </li>
-                      <li
-                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
-                        <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5"
-                          aria-hidden="true">emoji_events</span>
-                        <span>Medali Emas Tingkat Nasional POSN-2024 Bidang Bahasa Indonesia</span>
+                      <li>
+                        <button type="button" onclick="openCertificateModal('posn_indonesia')"
+                          class="w-full h-full text-left flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant hover:border-violet-accent/80 hover:text-dark-secondary hover:bg-dark-surface-container-high/60 transition-all duration-state-change group cursor-pointer">
+                          <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5 group-hover:scale-110 transition-transform"
+                            aria-hidden="true">emoji_events</span>
+                          <span class="flex-1">Medali Emas Tingkat Nasional POSN-2024 Bidang Bahasa Indonesia</span>
+                          <span class="material-symbols-outlined text-title-md opacity-0 group-hover:opacity-100 transition-opacity text-violet-accent shrink-0 mt-0.5" aria-hidden="true">visibility</span>
+                        </button>
                       </li>
-                      <li
-                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
-                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
-                          aria-hidden="true">verified</span>
-                        <span>Sertifikat TOEFL</span>
+                      <li>
+                        <button type="button" onclick="openCertificateModal('toefl')"
+                          class="w-full h-full text-left flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant hover:border-violet-accent/80 hover:text-dark-secondary hover:bg-dark-surface-container-high/60 transition-all duration-state-change group cursor-pointer">
+                          <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5 group-hover:scale-110 transition-transform"
+                            aria-hidden="true">verified</span>
+                          <span class="flex-1">Sertifikat TOEFL Prediction (Score 530)</span>
+                          <span class="material-symbols-outlined text-title-md opacity-0 group-hover:opacity-100 transition-opacity text-violet-accent shrink-0 mt-0.5" aria-hidden="true">visibility</span>
+                        </button>
                       </li>
-                      <li
-                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
-                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
-                          aria-hidden="true">verified</span>
-                        <span>Sertifikat Uji Kompetensi Berbasis Fiber Optic</span>
+                      <li>
+                        <button type="button" onclick="openCertificateModal('fiber_optic')"
+                          class="w-full h-full text-left flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant hover:border-violet-accent/80 hover:text-dark-secondary hover:bg-dark-surface-container-high/60 transition-all duration-state-change group cursor-pointer">
+                          <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5 group-hover:scale-110 transition-transform"
+                            aria-hidden="true">verified</span>
+                          <span class="flex-1">Sertifikat Uji Kompetensi Berbasis Fiber Optic</span>
+                          <span class="material-symbols-outlined text-title-md opacity-0 group-hover:opacity-100 transition-opacity text-violet-accent shrink-0 mt-0.5" aria-hidden="true">visibility</span>
+                        </button>
                       </li>
-                      <li
-                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
-                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
-                          aria-hidden="true">verified</span>
-                        <span>Sertifikat Uji Kompetensi Keahlian</span>
+                      <li>
+                        <button type="button" onclick="openCertificateModal('ukk_tkj')"
+                          class="w-full h-full text-left flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant hover:border-violet-accent/80 hover:text-dark-secondary hover:bg-dark-surface-container-high/60 transition-all duration-state-change group cursor-pointer">
+                          <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5 group-hover:scale-110 transition-transform"
+                            aria-hidden="true">verified</span>
+                          <span class="flex-1">Sertifikat Uji Kompetensi Keahlian (UKK TKJ)</span>
+                          <span class="material-symbols-outlined text-title-md opacity-0 group-hover:opacity-100 transition-opacity text-violet-accent shrink-0 mt-0.5" aria-hidden="true">visibility</span>
+                        </button>
                       </li>
-                      <li
-                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
-                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
-                          aria-hidden="true">verified</span>
-                        <span>Sertifikat PKL PT Telkom Indonesia</span>
+                      <li>
+                        <button type="button" onclick="openCertificateModal('pkl_telkom')"
+                          class="w-full h-full text-left flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant hover:border-violet-accent/80 hover:text-dark-secondary hover:bg-dark-surface-container-high/60 transition-all duration-state-change group cursor-pointer">
+                          <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5 group-hover:scale-110 transition-transform"
+                            aria-hidden="true">verified</span>
+                          <span class="flex-1">Sertifikat PKL PT Telkom Indonesia</span>
+                          <span class="material-symbols-outlined text-title-md opacity-0 group-hover:opacity-100 transition-opacity text-violet-accent shrink-0 mt-0.5" aria-hidden="true">visibility</span>
+                        </button>
                       </li>
-                      <li
-                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
-                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
-                          aria-hidden="true">verified</span>
-                        <span>Sertifikat Makesta IPNU IPPNU</span>
+                      <li>
+                        <button type="button" onclick="openCertificateModal('makesta_ipnu')"
+                          class="w-full h-full text-left flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant hover:border-violet-accent/80 hover:text-dark-secondary hover:bg-dark-surface-container-high/60 transition-all duration-state-change group cursor-pointer">
+                          <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5 group-hover:scale-110 transition-transform"
+                            aria-hidden="true">verified</span>
+                          <span class="flex-1">Sertifikat Makesta IPNU IPPNU</span>
+                          <span class="material-symbols-outlined text-title-md opacity-0 group-hover:opacity-100 transition-opacity text-violet-accent shrink-0 mt-0.5" aria-hidden="true">visibility</span>
+                        </button>
                       </li>
-                      <li
-                        class="flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant">
-                        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5"
-                          aria-hidden="true">verified</span>
-                        <span>Sertifikat Tahfidzul Qur'an</span>
+                      <li>
+                        <button type="button" onclick="openCertificateModal('tahfidz_quran')"
+                          class="w-full h-full text-left flex items-start gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant/40 font-body text-body-md text-dark-on-surface-variant hover:border-violet-accent/80 hover:text-dark-secondary hover:bg-dark-surface-container-high/60 transition-all duration-state-change group cursor-pointer">
+                          <span class="material-symbols-outlined text-title-md text-dark-secondary shrink-0 mt-0.5 group-hover:scale-110 transition-transform"
+                            aria-hidden="true">verified</span>
+                          <span class="flex-1">Sertifikat Tahfidzul Qur'an (2 Juz)</span>
+                          <span class="material-symbols-outlined text-title-md opacity-0 group-hover:opacity-100 transition-opacity text-violet-accent shrink-0 mt-0.5" aria-hidden="true">visibility</span>
+                        </button>
                       </li>
                     </ul>
                   </div>
@@ -914,7 +941,7 @@
       <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant/40">
         <span class="font-mono text-[12px] text-dark-on-surface-variant flex items-center gap-1">
           <span class="material-symbols-outlined text-sm text-success" aria-hidden="true">verified</span>
-          Dokumen Terverifikasi Puskanas (KSI-HP 2025)
+          <span id="certificate-modal-badge">Dokumen Terverifikasi</span>
         </span>
         <div class="flex items-center gap-gutter-sm">
           <button type="button" onclick="closeCertificateModal()"
