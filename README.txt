@@ -1,13 +1,10 @@
-# Rahman Abror Zati — Web Portfolio #
-
+# Rahman Abror Zati — Web Portfolio
 Portofolio web modern, responsif, dan interaktif untuk Rahman Abror Zati — Mahasiswa Teknik Informatika UNESA & Backend/Web Developer.
-
-## Menjalankan Portofolio ##
+## Menjalankan Portofolio
 1. Buka folder `Web_Portofolio` di text editor atau IDE (misal Antigravity, VS Code).
 2. Buka `index.html` menggunakan Live Server, ekstensi preview HTML, atau langsung di browser web favorit Anda.
 3. Pastikan terdapat koneksi internet untuk memuat Tailwind CSS CDN, Google Fonts, Material Symbols, dan React 18 CDN.
-
-## Struktur File Proyek ##
+## Struktur File Proyek
 - `index.html` — Struktur halaman web semantik (Hero, About & Education Timeline, Portfolio, Contact, Footer, CV Modal, Project Modal).
 - `style.css` — Styling custom, animasi hover interaktif (`.interactive-card`), efek GooeyNav (`.gooey-particle`), 3D glassmorphic folder (`.folder-stage`, `.folder-flap`, `.folder-paper`), dan konfigurasi reduced-motion.
 - `script.js` — Logika interaktif:
@@ -30,8 +27,7 @@ Portofolio web modern, responsif, dan interaktif untuk Rahman Abror Zati — Mah
 - `assets/sertifikat-ksi-matematika.jpg`, `assets/sertifikat-ksi-inggris.jpg`, `assets/sertifikat-ksi-sejarah.jpg` — Berkas scan sertifikat resmi Kompetisi Sains Indonesia (KSI-HP 2025) bidang Matematika, Bahasa Inggris, dan Sejarah (Pendidikan UNESA).
 - `assets/sertifikat-onsb-informatika.jpg`, `assets/sertifikat-posn-informatika.jpg`, `assets/sertifikat-posn-indonesia.jpg` — Berkas scan piagam medali emas olimpiade sains nasional (ONSB 2024 & POSN 2024).
 - `assets/sertifikat-toefl.jpg`, `assets/sertifikat-fiber-optic.jpg`, `assets/sertifikat-ukk-tkj.jpg`, `assets/sertifikat-pkl-telkom.jpg`, `assets/sertifikat-makesta-ipnu.jpg`, `assets/sertifikat-tahfidz-quran.jpg` — Berkas scan sertifikat keahlian, uji kompetensi, TOEFL, magang Telkom, Makesta IPNU, dan Tahfidzul Qur'an (Pendidikan SMK Islam Krembung).
-
-## Kustomisasi ##
+## Kustomisasi
 - Ganti `assets/profile.jpg` jika ingin memperbarui foto profil.
 - Perbarui `assets/rahman-abror-zati-cv.pdf` jika memiliki berkas CV terbaru.
 - Konten proyek, keahlian, dan riwayat pengalaman dapat disesuaikan pada objek `projectsData`, `SkillsFolderContent`, `ProjectsFolderContent`, dan `ExperienceFolderContent` di dalam `script.js`.
