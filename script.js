@@ -602,8 +602,8 @@ function handleContactSubmit(e) {
         ref: navRef,
         'aria-label': 'Primary Navigation',
         className: `relative flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded-full ${frame
-            ? 'bg-dark-surface-container-low/80 backdrop-blur-md border border-dark-outline-variant/60 shadow-inner'
-            : ''
+          ? 'bg-dark-surface-container-low/80 backdrop-blur-md border border-dark-outline-variant/60 shadow-inner'
+          : ''
           }`
       },
         // Gooey Blob Layer
@@ -650,10 +650,10 @@ function handleContactSubmit(e) {
             onMouseEnter: () => setHoveredIndex(idx),
             onMouseLeave: () => setHoveredIndex(null),
             className: `relative z-10 px-gutter-md ${size === 'md' ? 'py-1.5' : 'py-2'} rounded-full font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary ${isActive
-                ? 'text-dark-on-primary-container'
-                : isHovered
-                  ? 'text-dark-on-surface bg-dark-surface-container/50'
-                  : 'text-dark-on-surface-variant hover:text-dark-on-surface'
+              ? 'text-dark-on-primary-container'
+              : isHovered
+                ? 'text-dark-on-surface bg-dark-surface-container/50'
+                : 'text-dark-on-surface-variant hover:text-dark-on-surface'
               }`
           }, item.label);
         })
@@ -850,10 +850,7 @@ function handleContactSubmit(e) {
         icon: 'build',
         items: [
           { name: 'Git & GitHub', icon: 'commit' },
-          { name: 'Docker', icon: 'deployed_code' },
-          { name: 'Linux', icon: 'dns' },
           { name: 'XAMPP', icon: 'hub' },
-          { name: 'Google Colab', icon: 'analytics' },
           { name: 'Microsoft Office', icon: 'article' },
           { name: 'Canva', icon: 'brush' },
           { name: 'Mikrotik', icon: 'router' }
@@ -1187,8 +1184,8 @@ function handleContactSubmit(e) {
               type: 'button',
               onClick: () => setActiveFolder(f.id),
               className: `inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-md font-label text-label-lg transition-colors duration-state-change cursor-pointer ${activeFolder === f.id
-                  ? 'bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container'
-                  : 'bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface'
+                ? 'bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container'
+                : 'bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface'
                 }`
             },
               e('span', { className: 'material-symbols-outlined text-title-md', 'aria-hidden': 'true' }, f.icon),
