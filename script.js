@@ -153,7 +153,7 @@ const projectsData = {
       'Rekapitulasi sarana prasarana & export laporan PDF akreditasi',
       'Pengelolaan master data kategori dan ruang penyimpanan'
     ],
-    github: 'https://github.com/019RahmanAbrorZati',
+    github: 'https://github.com/019RahmanAbrorZati/SISTEM-ASET-SEKOLAH',
     images: [
       {
         src: 'assets/sarpras-1.png',
@@ -259,7 +259,7 @@ const projectsData = {
       'Desain antarmuka modern, adaptif dan responsif multi-device',
       'Deployment dan konfigurasi server produksi pada cPanel hosting'
     ],
-    github: 'https://github.com/019RahmanAbrorZati',
+    github: 'https://github.com/019RahmanAbrorZati/TugasUasPBP',
     images: [
       {
         src: 'assets/nike-1.jpg',
@@ -895,7 +895,7 @@ function handleContactSubmit(e) {
         img: 'assets/sarpras-2.png',
         stack: ['PHP', 'MySQL', 'PDO', 'FPDF', 'XAMPP'],
         features: ['CRUD data aset', 'Peminjaman & pengembalian', 'Laporan inventaris PDF'],
-        github: 'https://github.com/019RahmanAbrorZati'
+        github: 'https://github.com/019RahmanAbrorZati/SISTEM-ASET-SEKOLAH'
       },
       {
         key: 'skypulse',
@@ -928,7 +928,7 @@ function handleContactSubmit(e) {
         img: 'assets/nike-1.jpg',
         stack: ['PHP 8.2', 'MySQL', 'JavaScript', 'Tailwind CSS', 'cPanel'],
         features: ['Katalog, wishlist & keranjang belanja', 'Checkout QR Code E-Wallet & pelacakan pesanan', 'Dashboard admin produk, pesanan & pengguna'],
-        github: 'https://github.com/019RahmanAbrorZati'
+        github: 'https://github.com/019RahmanAbrorZati/TugasUasPBP'
       }
     ];
 
