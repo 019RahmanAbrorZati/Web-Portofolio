@@ -244,6 +244,28 @@ const projectsData = {
         caption: 'Mode Bulu Tangkis — Sistem Reli Poin & Kemenangan Set'
       }
     ]
+  },
+  nike: {
+    category: 'Project 04 // E-Commerce Platform',
+    title: 'Nike Signature — Website E-Commerce',
+    desc: 'Platform e-commerce penjualan sepatu berbasis web yang dikembangkan bersama tim (proyek mata kuliah Pemrograman Berbasis Platform) menggunakan PHP 8.2 dan MySQL. Mencakup fitur pelanggan lengkap (katalog, wishlist, keranjang belanja, checkout pembayaran QR Code E-Wallet, pelacakan pesanan, dan ulasan), dashboard admin (manajemen produk, pesanan, dan pengguna), desain adaptif responsif, serta deployment ke cPanel hosting.',
+    features: [
+      'Katalog sepatu interaktif dengan filter kategori & pencarian',
+      'Manajemen wishlist & keranjang belanja (cart) real-time',
+      'Proses checkout pembayaran terintegrasi QR Code E-Wallet',
+      'Pelacakan status pesanan pelanggan & ulasan/rating produk',
+      'Dashboard admin: pengelolaan produk, pesanan, dan data pengguna',
+      'Sistem autentikasi aman & halaman profil akun pelanggan',
+      'Desain antarmuka modern, adaptif dan responsif multi-device',
+      'Deployment dan konfigurasi server produksi pada cPanel hosting'
+    ],
+    github: 'https://github.com/019RahmanAbrorZati',
+    images: [
+      {
+        src: 'assets/nike-1.jpg',
+        caption: 'Nike E-Commerce Website — UI/UX Showcase & Fitur Lengkap'
+      }
+    ]
   }
 };
 
@@ -264,7 +286,7 @@ function openProjectModal(key) {
     if (data.images && data.images.length > 0) {
       galleryWrap.classList.remove('hidden');
       gallery.innerHTML = data.images.map((img) => `
-        <div class="rounded-lg overflow-hidden border border-dark-outline-variant/60 bg-dark-surface-container-lowest group flex flex-col shadow-md">
+        <div class="rounded-lg overflow-hidden border border-dark-outline-variant/60 bg-dark-surface-container-lowest group flex flex-col shadow-md ${data.images.length === 1 ? 'md:col-span-2' : ''}">
           <div class="relative overflow-hidden aspect-[2/1] sm:aspect-[16/9] bg-dark-surface-container-lowest">
             <img src="${img.src}" alt="${img.caption}" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="window.open('${img.src}', '_blank')">
           </div>
@@ -899,10 +921,21 @@ function handleContactSubmit(e) {
         stack: ['HTML', 'CSS', 'JavaScript'],
         features: ['Multi mode olahraga', 'Kustomisasi tim & aturan skor', 'Undo, reset & local storage'],
         github: 'https://github.com/019RahmanAbrorZati/Papan-Skor-Arena'
+      },
+      {
+        key: 'nike',
+        code: 'Project 04',
+        category: 'E-Commerce Platform',
+        title: 'Nike Signature — Website E-Commerce',
+        desc: 'Platform e-commerce penjualan sepatu berbasis web bersama tim (mata kuliah PBP) menggunakan PHP 8.2 dan MySQL.',
+        img: 'assets/nike-1.jpg',
+        stack: ['PHP 8.2', 'MySQL', 'JavaScript', 'Tailwind CSS', 'cPanel'],
+        features: ['Katalog, wishlist & keranjang belanja', 'Checkout QR Code E-Wallet & pelacakan pesanan', 'Dashboard admin produk, pesanan & pengguna'],
+        github: 'https://github.com/019RahmanAbrorZati'
       }
     ];
 
-    return e('div', { className: 'grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch' },
+    return e('div', { className: 'grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch' },
       projects.map((p) =>
         e('article', {
           key: p.key,
@@ -1078,12 +1111,13 @@ function handleContactSubmit(e) {
       {
         id: 'projects',
         label: 'Projects',
-        description: 'Tiga proyek utama sistem web, dashboard API, dan aplikasi interaktif.',
+        description: 'Empat proyek unggulan sistem web, platform e-commerce, dashboard API, dan aplikasi interaktif.',
         icon: 'folder_special',
         items: [
           { title: 'Sistem Informasi Manajemen Aset' },
           { title: 'SkyPulse Weather Dashboard' },
-          { title: 'Papan Skor Arena' }
+          { title: 'Papan Skor Arena' },
+          { title: 'Nike Signature E-Commerce' }
         ]
       },
       {
